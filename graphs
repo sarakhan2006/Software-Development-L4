@@ -1,0 +1,230 @@
+import numpy as np
+import matplotlib as plt
+from math import sin
+from math import cos
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+
+import numpy as np
+import matplotlib.pyplot as plt
+######
+
+x = np.linspace(-10,10,100)
+y = 3*x**2 + 7*x + 9
+plt.plot(x,y,'b',linewidth=3)
+plt.show()
+
+#######
+# Define the range of x values
+x = np.linspace(0, 2*np.pi, 400)  # 400 points from 0 to 2π
+
+# Define the functions
+y1 = np.sin(3 * x) + np.cos(x)
+y2 = np.sin(x) + np.sin(x + np.pi/3)
+
+# Create a figure and axes
+fig, ax = plt.subplots(2, 1, figsize=(10, 8))  # Two subplots in one column
+
+# Plot y1
+ax[0].plot(x, y1, label='y1 = sin(3x) + cos(x)', color='blue')
+ax[0].set_title('Plot of y1')
+ax[0].set_xlabel('x')
+ax[0].set_ylabel('y1')
+ax[0].grid()
+ax[0].legend()
+
+# Plot y2
+ax[1].plot(x, y2, label='y2 = sin(x) + sin(x + π/3)', color='green')
+ax[1].set_title('Plot of y2')
+ax[1].set_xlabel('x')
+ax[1].set_ylabel('y2')
+ax[1].grid()
+ax[1].legend()
+
+# Display the plots
+plt.tight_layout()  # Adjust layout for better appearance
+plt.show()
+
+#######
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Define the range of x values
+x = np.linspace(0, 2 * np.pi, 100)
+
+# Define the functions
+y1 = np.sin(x)
+y2 = -np.cos(x - np.pi/2)
+
+# Create the plot
+plt.figure(figsize=(10, 6))
+
+# Plot y1 with specified style
+plt.plot(x, y1, linewidth=3, color='red', linestyle='--', label='y1 = sin(x)')
+
+# Plot y2 with specified style
+plt.plot(x, y2, linewidth=4, color='blue', linestyle=':', label='y2 = -cos(x - π/2)')
+
+# Add titles and labels
+plt.title('Plot of y1 and y2')
+plt.xlabel('x')
+plt.ylabel('y')
+plt.axhline(0, color='black', linewidth=0.5, ls='--')
+plt.axvline(0, color='black', linewidth=0.5, ls='--')
+plt.grid()
+plt.legend()  # Show the legend
+
+# Display the plot
+plt.show()
+
+######
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Define the range of x values
+x = np.linspace(0, 2 * np.pi, 200)
+
+# Define the function
+y = np.sin(x**2)
+
+# Create the plot
+plt.figure(figsize=(10, 6))  # Optional: specify the size of the figure
+plt.plot(x, y, 'g', linewidth=2)  # Green line with linewidth of 2
+
+# Add title and labels
+plt.title('Plot of y = sin(x²)')
+plt.xlabel('x')
+plt.ylabel('y')
+
+# Add gridlines for better readability
+plt.grid()
+
+# Display the plot
+plt.show()
+###########################
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Define the range of x values
+x = np.linspace(0, 2 * np.pi, 200)
+
+# Create subplots
+fig, ax = plt.subplots(1, 2, figsize=(12, 5))  # 1 row, 2 columns
+
+# Plot y1 = sin(x)
+ax[0].plot(x, np.sin(x), 'r--', linewidth=3)
+ax[0].set_title('y = sin(x)')
+ax[0].set_xlabel('x')
+ax[0].set_ylabel('y')
+ax[0].grid()
+
+# Plot y2 = sin(x²)
+ax[1].plot(x, np.sin(x**2), 'b:', linewidth=2)
+ax[1].set_title('y = sin(x²)')
+ax[1].set_xlabel('x')
+ax[1].set_ylabel('y')
+ax[1].grid()
+
+# Adjust the layout to avoid overlap
+plt.tight_layout()
+
+# Display the plots
+plt.show()
+
+#######################
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Define the range of x values
+x = np.linspace(0, 2 * np.pi, 400)  # 400 points for smooth curves
+
+# Define the functions
+y1 = np.sin(3 * x) + np.cos(x)  # y1 = sin(3x) + cos(x)
+y2 = np.sin(x) + np.sin(x + np.pi / 3)  # y2 = sin(x) + sin(x + π/3)
+
+# Create subplots
+fig, ax = plt.subplots(1, 2, figsize=(12, 5))  # 1 row, 2 columns
+
+# Plot y1
+ax[0].plot(x, y1, 'r-', linewidth=3)
+ax[0].set_title('Plot of y1 = sin(3x) + cos(x)')
+ax[0].set_xlabel('x')
+ax[0].set_ylabel('y1')
+ax[0].grid()
+
+# Plot y2
+ax[1].plot(x, y2, 'b-', linewidth=3)
+ax[1].set_title('Plot of y2 = sin(x) + sin(x + π/3)')
+ax[1].set_xlabel('x')
+ax[1].set_ylabel('y2')
+ax[1].grid()
+
+# Adjust the layout to avoid overlap
+plt.tight_layout()
+
+# Display the plots
+plt.show()
+
+
+#####################
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Define the range of t values
+t = np.linspace(-2 * np.pi, 2 * np.pi, 400)  # 400 points from -2π to 2π
+
+# Calculate x and y
+x = 16 * np.sin(t)**3
+y = 13 * np.cos(t) - 5 * np.cos(2*t) - 2 * np.cos(3*t) - np.cos(4*t)
+
+# Create the plot
+plt.plot(x, y, 'r')
+plt.title('Plot of the Function')
+plt.xlabel('x')
+plt.ylabel('y')
+plt.grid()
+plt.axhline(0, color='black',linewidth=0.5, ls='--')
+plt.axvline(0, color='black',linewidth=0.5, ls='--')
+plt.show()
+
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Define the range of x values
+x = np.linspace(-10, 10, 400)  # 400 points from -10 to 10
+
+# Define the functions
+y1 = x + 1
+y2 = x**2 + 3*x + 5
+y3 = -np.exp(x)
+
+# Create the plot
+plt.figure(figsize=(10, 6))
+plt.plot(x, y1, label='y1 = x + 1', color='blue')
+plt.plot(x, y2, label='y2 = x² + 3x + 5', color='green')
+plt.plot(x, y3, label='y3 = -e^x', color='red')
+
+# Add titles and labels
+plt.title('Plot of Different Functions')
+plt.xlabel('x')
+plt.ylabel('y')
+plt.axhline(0, color='black', linewidth=0.5, ls='--')
+plt.axvline(0, color='black', linewidth=0.5, ls='--')
+plt.grid()
+plt.legend()  # Show the legend
+
+# Display the plot
+plt.show()
+
+
+t = np.linspace(0,2*np.pi,100)
+x = np.cos(t)
+y = np.sin(t)
+plt.plot(x,y)
+plt.gca().set_aspect('equal')
+plt.show()
